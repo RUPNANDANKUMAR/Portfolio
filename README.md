@@ -1,0 +1,1 @@
+This is my personal portfolio website built to showcase my skills, projects, and contact information. It highlights my journey as a developer and provides a central place where recruiters can view my work.
